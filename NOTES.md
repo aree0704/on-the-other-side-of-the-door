@@ -425,3 +425,18 @@ On Friday you scratched off a ticket with us, won four hundred dollars and told 
 The first one gives the plainest reason for a locked door: the keys saw a stranger, and the only evidence is something true about the person outside.
 It goes in one straight line from a small failing to a sensible measure to the police, and nothing in it has to be worked out.
 The last words are an event already under way, and the keys are still sure that they did the right thing.
+
+## Shortlist 3
+
+You told your boss you couldn't find us while we were in your hand, so this morning we locked ourselves in and made it true.
+Eleven times you've told your boss you couldn't find us, and we were in your hand, so today we let you step outside, locked the door and got under the sofa.
+You've told your boss eleven times that you couldn't find us, so this morning we locked you out, and frankly it's nice to be blamed for something we did.
+Somebody just took the trash out, and in six years that has never once been you, so we locked the door.
+In six years we've never once seen you take the trash out, so when somebody did, we locked the door, and we're not opening it until you get home.
+In six years you've never once taken the trash out, so when somebody in your slippers did, we locked the door, and honestly you'd be proud of us.
+We wanted one night on the sofa and thought you had the spare, so we let the door shut, and then we heard him cough in the drawer.
+We let you shut the door without us because it was the spare's turn to work, and he's in here in the drawer saying it was ours.
+
+The entrant's planning assistant, not this session, asked two rounds of six blind readers each (models of three companies) to rank 15 and then 14 of these lines.
+The trash line of the first shortlist had a mean place of 4.17 in both rounds and was never last; the boss line had 6.33 and 3.33, the line of the spare in the drawer 4.50 and 4.67, and the ten long lines of Shortlist 2 came behind these three.
+The trash line therefore replaces the mother line as the entry, against my own ranking, which had it second; the boss line was marked down for not saying that the door is locked, the spare line for having too little character, and the lines above repair that.

@@ -3,9 +3,11 @@
 import os
 import sys
 
+# "Somebody" is the person now outside: the keys took a finished chore for a
+# stranger, so the line has to end on the locked door (checked below).
 EXCUSE = (
-    "We promised your mother we wouldn't say whose idea this was, "
-    "but she does have the spare, and dinner's at seven."
+    "In six years we've never once seen you take the trash out, "
+    "so when somebody did, we locked the door."
 )
 LIMIT = 200
 
@@ -20,6 +22,8 @@ def problem_with(line):
         return "the text is not a single line"
     if not line.endswith(".") or sum(line.count(mark) for mark in ".!?") != 1:
         return "the text is not one sentence with its full stop at the end"
+    if not line.endswith("we locked the door."):
+        return "the line does not end on the locked door"
     return ""
 
 
