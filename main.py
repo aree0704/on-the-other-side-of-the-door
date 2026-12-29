@@ -4,8 +4,8 @@ import os
 import sys
 
 EXCUSE = (
-    "You left the iron on, so one of us stayed in to turn it off, "
-    "and then we remembered we don't have hands."
+    "We promised your mother we wouldn't say whose idea this was, "
+    "but she does have the spare, and dinner's at seven."
 )
 LIMIT = 200
 
@@ -18,6 +18,8 @@ def problem_with(line):
         return f"the line has {len(line)} characters, the limit is {LIMIT}"
     if len(line.splitlines()) != 1:
         return "the text is not a single line"
+    if not line.endswith(".") or sum(line.count(mark) for mark in ".!?") != 1:
+        return "the text is not one sentence with its full stop at the end"
     return ""
 
 
