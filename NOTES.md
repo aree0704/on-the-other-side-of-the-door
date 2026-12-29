@@ -320,3 +320,108 @@ We thought you had the spare, and the spare, who's in the drawer with us, though
 It is an excuse (somebody put them up to it), it has a voice (they give the secret away in the act of keeping it),
 it has the spare key and an hour of the clock, and "dinner's at seven" turns a mishap into a plan. The spare key and
 the gym key's strike are the two crowded subjects in the list, each taken one step further.
+
+# Second set (revision 2)
+
+Long lines: a person with a name, one number that hurts, one scene, a straight face, and last words that do something
+to the one outside.
+
+## Lines 2
+
+L01 In eleven years we've never seen you take the trash out, so when somebody in your bathrobe did, we locked the door, and Helen across the hall has already called the police.
+L02 At six this morning somebody went running in your shoes, and we've known you for nine years, so we locked the door, and your wife is describing you to an officer.
+L03 You told Grandpa he didn't have to wait up, so at ten we locked the door and went to bed, and he has already taken out both his hearing aids.
+L04 Last month you told Oliver you missed his improv show because you were locked out, so tonight we've made it true, and he's on his way to take you to the nine o'clock one.
+L05 You've told Martin at work four times that you couldn't find us, and four times we were in your hand, so today we've made it true, and he'd like to hear it from you in person.
+L06 You told Emma, who's six, never to open the door while you're out, even if it sounds just like you, so we locked it, and she says you have one try left at the password.
+L07 You told your sister for forty minutes that you never meet anyone, so we've locked you out on the stairs in a bathrobe, and Tom from upstairs gets home at six.
+L08 Fourteen times you've told Helen next door you'd love to see her cruise photos but had to run, so we've locked the door, and she's putting the kettle on.
+L09 On Saturday you shouted catch and threw us at Kevin, who has never caught anything in his life, so today we stayed in, and he's down there with the spare, about to shout it back.
+L10 On the third of January you told the gym key you'd see him tomorrow, and he's asked us every day since, so we stayed in with him, and you can tell him yourself through the letterbox.
+L11 Last year you told Nina you hate surprises, so with nineteen people and a cake behind your sofa we thought we'd lock the door until you've practised your face.
+L12 You gave Sophie the talk about checking for her keys nine times this month, so when you shut the door without us we said nothing, and she's home at four to give it back.
+L13 You told Leo that nobody leaves this house until his room is tidy, and then you left, so we locked the door, and Leo says you can come in when you've thought about what you did.
+L14 On Friday you scratched off a ticket with us, won four hundred dollars and told Mia it was forty, so today we stayed in to tell her, and now she isn't opening the door either.
+L15 You told fourteen guests we'd be waiting for them under the flowerpot, but it started to rain, so we waited in here, and their bus has just turned into your street.
+L16 For six years you've called the man next door buddy because it was too late to ask, so we've locked you out without a phone, and you'll need to know that it's Gerald.
+L17 You promised Nina you'd water her fern while she was in Spain, and that was nineteen days ago, so somebody had to stay in with it at the end, and her taxi is on the bridge.
+L18 You told your mother on Sunday you'd love to visit but couldn't find an evening, so we found you one, and she has the spare, the good plates out, and nine albums of you as a baby.
+L19 On Thursday you ate the lasagna marked Dave and told him it was the cat, so when you went out without us we left it up to Dave, and he's heard the bell six times.
+L20 You've told Gerald four Saturdays in a row that you'd shovel the shared steps, so we've locked you out on them, and he's at his window, and the shovel's behind you.
+L21 You swore to your dad you'd always know where his car keys were, so we've stayed on the driver's seat where you can see us perfectly, and your sister Anna has already sent him the photo.
+L22 You took Claire to Lisbon for nine days, left us in a drawer and brought us back a key ring, so now we're having nine days at home, and we'll bring you a fridge magnet.
+L23 On Monday you held up the little brass one and asked Nina what on earth he was for, and he heard you, so we've stayed in with him, and you can come back when you have an answer.
+L24 You've told Sandra at the dentist five times that you couldn't get out of the house, so this morning we've got you out of it, and she's holding the chair for you until ten.
+L25 You told your mother-in-law you'd vacuumed under the sofa cushions, so we went down there to check, and it's eleven coins and half a biscuit, and Linda's here at five.
+L26 The cat fell asleep on us at ten to eight, which is what you told Karen at work in March, so we've stayed exactly where we are, and you can ring her and say it's happened again.
+L27 You've told Biscuit not now nine times since Friday, so when you left we didn't jingle and get his hopes up, and now he's at the window with the lead in his mouth, looking at you.
+L28 On Friday you told Priya you were in the car when you were in the shower, so we're on our way to the door in just the same sense, and she's been at the restaurant since seven.
+L29 For eleven mornings you've asked the hall mirror for a raise and then said nothing at work, so today we've kept you away from the mirror, and Karen's picking you up in four minutes.
+L30 On Sunday you opened a tin of paint with us and told Paul we were only keys, so today we stayed in, and he's found you a locksmith who wants a hundred and eighty dollars to disagree.
+L31 You've told Ruth from the book club three months running that you left the book at home, so today we've locked it in with us, and she's coming round with her copy and some questions.
+L32 You've had Arthur's ladder in our hall since 2019 and you keep telling him you can't find it, so we've shut it in with us, and the only way to that window is to go and ask him for one.
+L33 On Saturday you stood in Marta's doorway saying goodbye for fifty minutes with us in your hand, so tonight we sat down before you started, and she says you may as well come back in.
+L34 This morning you came back once for the stove and once for the iron, so we waited on the hook for our turn, and Alex has been in the car with the engine running for eleven minutes.
+L35 Last time you told Leo you'd be two minutes you met Helen and were gone for fifty, so this time we locked up behind you, and he's eaten his dinner and is starting on yours.
+L36 In March you gave Kevin the spare and told him to guard it with his life, so tonight we've locked you out to see how he's doing, and he says he'll need to see some ID.
+L37 You told Max that every light left on comes out of his allowance, so we stayed in to count yours, and it's seven, and he's coming to the window with the bill.
+L38 You told Nina the ice cream was finished and hid it behind the peas, so somebody had to stay in and tell her, and she's on her second bowl and isn't getting up.
+L39 Eleven times you've told your aunt Rosa you'd ring her when you had a minute, so we've locked the door to give you one, and she's just turned into your street.
+L40 Every morning you pat all six pockets for us on the front step while Gerald watches from his window, so today we stayed in to spare you that, and he's coming over to help you look.
+
+## Struck after reading aloud
+
+- A listener stops to work something out: L02 (whose wife, which officer), L16 (buddy, too late, Gerald: three steps),
+  L23, L28 ("the same sense"), L29 (the mirror), L30 ("to disagree"), L32 (which window), L34.
+- A complaint or a tease, hardly an excuse: L22, L27, L37, L39.
+- Something else in the house could say it unchanged: L17 (the fern), L25 (the sofa), L38 (the freezer).
+- Same thought as a better line: L05 (as L04), L13 and L35 (Leo; L12 is clearer), L18 (the first set has the mother),
+  L20 and L24 (as L07, with less to see), L26 (the first set has the cat, shorter), L31 (as L04).
+- Good, but not among the ten: L06 (the child takes over from the keys, and the first set has the same rule), L10 (the
+  gym joke is old), L15 (no blow to the person except the bus), L19 (Dave is in the first set), L21 (two people to
+  place), L33 (the end is kind), L40 (the end is soft, since we are known to be inside).
+
+## Small changes to the ones that stayed
+
+- L01: Joan instead of Helen, who is in L08.
+- L07: "in your pyjamas" instead of the bathrobe, which is in L01.
+- L09: "your brother Paul" instead of Kevin, who is in L36.
+- L12: "she'll be home at four to give it back to you", so that nobody has to look for what "it" is.
+- L36: "to see if he meant it, and he's asking you for two forms of ID": the test is said, the end is an exact demand.
+
+## The best eight of the second set, in pairs
+
+My own reading again, both orders, margins as "first/second". A line named first in "over" won in both orders.
+
+| line | over | margins | why |
+|---|---|---|---|
+| L01 | L03, L04, L08, L36, L12, L07, L09 | 1/1, 2/1, 2/1, 2/2, 2/2, 2/2, 3/2 | the reason for the lock is stated, sensible and insulting; the police are the biggest last step |
+| L03 | L04, L08, L36, L12, L07, L09 | 1/1, 1/1, 2/1, 2/2, 2/1, 2/2 | shortest, one instruction obeyed too well, the hearing aids close the last way in |
+| L04 | L08, L36, L12, L07, L09 | 1/1, 1/1, 2/1, 2/1, 2/2 | a lie anybody has told, made true as a favour |
+| L08 | L36, L12, L07, L09 | 1/1, 1/1, 1/1, 2/1 | same machine as L04, the kettle is quieter than Oliver |
+| L36 | L12, L07, L09 | 1/1, 1/1, 1/1 | the crowded spare, given a guard who does his job; Kevin gets the laugh, not the keys |
+| L12 | L07, L09 | 1/1, 1/1 | the lecture comes home; the keys only kept quiet |
+| L07 | L09 | 1/1 | clear and filmable, a little less innocent |
+
+L11 and L14 were read against L09, the last of the eight: L11 won 1/1 (a kinder excuse and a better last clause), L14
+lost 1/1 (three facts before the turn). L11 therefore stands above L09, L14 below it.
+
+What could be said against L01: taking out the trash is the commonest way to be locked out, so other entries will
+start there. They start there as an accident, though; here it is the evidence against the person.
+
+## Shortlist 2
+
+In eleven years we've never seen you take the trash out, so when somebody in your bathrobe did, we locked the door, and Joan across the hall has already called the police.
+You told Grandpa he didn't have to wait up, so at ten we locked the door and went to bed, and he has already taken out both his hearing aids.
+Last month you told Oliver you missed his improv show because you were locked out, so tonight we've made it true, and he's on his way to take you to the nine o'clock one.
+Fourteen times you've told Helen next door you'd love to see her cruise photos but had to run, so we've locked the door, and she's putting the kettle on.
+In March you gave Kevin the spare and told him to guard it with his life, so tonight we locked you out to see if he meant it, and he's asking you for two forms of ID.
+You gave Sophie the talk about checking for her keys nine times this month, so when you shut the door without us we said nothing, and she'll be home at four to give it back to you.
+You told your sister for forty minutes that you never meet anyone, so we've locked you out on the stairs in your pyjamas, and Tom from upstairs gets home at six.
+Last year you told Nina you hate surprises, so with nineteen people and a cake behind your sofa we thought we'd lock the door until you've practised your face.
+On Saturday you shouted catch and threw us at your brother Paul, who has never caught anything in his life, so today we stayed in, and he's down there with the spare, about to shout it back.
+On Friday you scratched off a ticket with us, won four hundred dollars and told Mia it was forty, so today we stayed in to tell her, and now she isn't opening the door either.
+
+The first one gives the plainest reason for a locked door: the keys saw a stranger, and the only evidence is something true about the person outside.
+It goes in one straight line from a small failing to a sensible measure to the police, and nothing in it has to be worked out.
+The last words are an event already under way, and the keys are still sure that they did the right thing.
