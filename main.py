@@ -1,0 +1,37 @@
+"""Writes the keys' one-sentence excuse to entry.txt."""
+
+import os
+import sys
+
+EXCUSE = (
+    "You left the iron on, so one of us stayed in to turn it off, "
+    "and then we remembered we don't have hands."
+)
+LIMIT = 200
+
+
+def problem_with(line):
+    """Say what is wrong with the line, or return an empty string."""
+    if not line.strip():
+        return "the line is blank"
+    if len(line) > LIMIT:
+        return f"the line has {len(line)} characters, the limit is {LIMIT}"
+    if len(line.splitlines()) != 1:
+        return "the text is not a single line"
+    return ""
+
+
+def main():
+    problem = problem_with(EXCUSE)
+    if problem:
+        print(f"error: {problem}", file=sys.stderr)
+        return 1
+    folder = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, "entry.txt"), "wb") as handle:
+        handle.write(EXCUSE.encode("utf-8"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
