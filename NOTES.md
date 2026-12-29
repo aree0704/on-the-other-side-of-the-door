@@ -440,3 +440,9 @@ We let you shut the door without us because it was the spare's turn to work, and
 The entrant's planning assistant, not this session, asked two rounds of six blind readers each (models of three companies) to rank 15 and then 14 of these lines.
 The trash line of the first shortlist had a mean place of 4.17 in both rounds and was never last; the boss line had 6.33 and 3.33, the line of the spare in the drawer 4.50 and 4.67, and the ten long lines of Shortlist 2 came behind these three.
 The trash line therefore replaces the mother line as the entry, against my own ranking, which had it second; the boss line was marked down for not saying that the door is locked, the spare line for having too little character, and the lines above repair that.
+
+## Third round of readers
+
+The planning assistant then asked six new blind readers to rank the eight repaired lines above together with four older ones.
+The first repaired boss line had a mean place of 3.17 of 12 and was first for three of the six, while the trash line came to 7.17 and the older line of the spare in the drawer to 5.67.
+The boss line, which now says that the keys locked themselves in, therefore replaces the trash line as the entry.

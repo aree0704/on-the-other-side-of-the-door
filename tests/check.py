@@ -32,7 +32,7 @@ def main():
         "one line, no break at the end": len(text.splitlines()) == 1 and text == text.strip(),
         "one full stop, at the end": text.endswith(".") and text.count(".") == 1,
         "no other sentence end": "!" not in text and "?" not in text,
-        "ends on the locked door": text.endswith("we locked the door."),
+        "says that the keys locked themselves in": "we locked ourselves in" in text,
         "the README shows this line": f"\n> {text}\n" in (ROOT / "README.md").read_text("utf-8"),
     }
     for name, passed in checks.items():
